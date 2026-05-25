@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gajanan Photography - Elegant Studio Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body oncontextmenu="return false;" ondragstart="return false;">
+
+    <div id="safeguard-modal" class="modal-safeguard">
+        <div class="modal-content">
+            <h3>Image Copyright Notice</h3>
+            <p>The images displayed on this website are the copyrighted property of **Gajanan Photography**. They are presented here for portfolio viewing only. **Screenshots and downloads are unauthorized.**</p>
+            <p>For **high-resolution images, prints, or full digital rights**, please contact us directly for purchase.</p>
+            <button id="dismiss-safeguard">I Understand</button>
+        </div>
+    </div>
+
+    <div id="gallery-modal" class="gallery-modal">
+        <div class="modal-content">
+            <button class="close-btn">&times;</button>
+            <div class="gallery-container">
+                <canvas id="photo-canvas"></canvas>
+                <div class="canvas-overlay"></div>
+                <div class="controls-container">
+                    <button id="prev-btn" class="nav-btn">&lt;</button>
+                    <button id="next-btn" class="nav-btn">&gt;</button>
+                </div>
+            </div>
+            <div class="info-bar">
+                <span id="image-caption" class="caption"></span>
+                <span id="image-index" class="index-counter"></span>
+            </div>
+            <div id="loading-spinner" class="spinner"></div>
+        </div>
+    </div>
+
+    <header id="home">
+        <nav class="fixed-nav">
+            <div class="logo">Gajanan Photography</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="scroll-link">Home</a></li>
+                <li><a href="#about" class="scroll-link">About</a></li>
+                <li><a href="#services" class="scroll-link">Services</a></li>
+                <li><a href="#albums" class="scroll-link">Albums</a></li>
+                <li><a href="#contact" class="scroll-link">Contact</a></li>
+                <li><a href="#contact" class="book-now-btn scroll-link">Book Now</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <h1>Capturing Your Moments, Elegantly.</h1>
+            <p class="subtitle">Photography Studio of Vishal Darji.</p>
+            <a href="#albums" class="cta-button scroll-link">View Portfolio</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <h2>About **Vishal Darji**</h2>
+            <div class="about-content">
+                <p>Welcome to **Gajanan Photography**. My name is Vishal Darji, and I have a passion for capturing the authentic emotion and subtle beauty in every frame. My style blends contemporary elegance with timeless warmth, focusing on genuine human connections.</p>
+                <p>Based in Ahmedabad, we specialize in wedding, family, and corporate event photography, delivering personalized service and exceptional quality.</p>
+            </div>
+        </section>
+
+        <section id="services" class="section">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Wedding Photography</h3>
+                    <p>Candid and traditional coverage for your special day.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Family Portraits</h3>
+                    <p>Beautiful, lasting memories of your loved ones.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Corporate Events</h3>
+                    <p>Professional documentation of your business milestones.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="albums" class="section">
+            <h2>Featured Albums</h2>
+            <div id="albums-grid" class="albums-grid">
+                </div>
+        </section>
+        
+        <section id="pricing" class="section small-section">
+            <h2>Packages Overview</h2>
+            <p>Our packages are customizable to fit your needs. They typically include **full-day coverage**, **professionally edited high-resolution images**, and **a private online gallery**. Contact us for a detailed quote.</p>
+            <a href="#contact" class="cta-button scroll-link">Request Detailed Quote</a>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Get In Touch</h2>
+            <p>We'd love to hear about your project! Reach out to discuss your photography needs or to book a session.</p>
+            <div class="contact-links">
+                <a href="tel:7600800896" class="contact-link">
+                    <span class="icon">&#9742;</span> Call Us: **7600800896**
+                </a>
+                <a href="mailto:gajananphotography4786" class="contact-link">
+                    <span class="icon">&#9993;</span> Email Us: **gajananphotography4786**
+                </a>
+                <a href="https://www.youtube.com/@gajananphotography4786" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    <span class="icon">&#x1F3A5;</span> Watch Our Work on **YouTube**
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Gajanan Photography. All rights reserved.</p>
+        <p class="copyright-notice">
+            **Images are property of Gajanan Photography.** For high-resolution images or prints, contact us.
+        </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
